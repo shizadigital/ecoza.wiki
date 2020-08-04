@@ -62,11 +62,11 @@ Setelah membuat file Migration database Anda dapat menjalankan perintah berikut:
 
 Terdapat 2 perintah yang dapat Anda gunakan untuk mengimpor database local Anda.
 
-### 1. Impor semua Migration yang telah Anda buat
+### 1. Install semua Migration yang telah Anda buat
 ```sh
 $ php index.php Migration install
 ```
-### 2. Impor Migration untuk database tertentu
+### 2. Install Migration untuk database tertentu
 ```sh
 $ php index.php Migration install {table name}
 ```
