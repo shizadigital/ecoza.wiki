@@ -2,7 +2,7 @@ Untuk mengelola database dengan mudah, Anda dapat menggunakan metode Migration d
 
 Silahkan gunakan command prompt/terminal pada komputer Anda.
 
-## 1. Create New Migration
+## 1. Buat Migration Baru
 
 Format: `php index.php Migration create {table name}`
 
@@ -68,7 +68,7 @@ class Table_attribute {
 }
 ```
 
-## 2. Install Migration
+## 2. Installasi Migration
 
 Setelah membuat file Migration database Anda dapat menjalankan perintah berikut:
 
@@ -89,7 +89,7 @@ $ php index.php Migration install attribute
 
 > Note: Pada perintah ini Anda hanya dapat mengimpor database kosong tanpa data didalamnya.
 
-## 3. Install Migration with Seeder
+## 3. Installasi Migration dengan Seeding
 
 Silahkan tambah perintah `seeder` setelah `install` untuk mengimpor database. Namun sebelum itu silahkan buat data seeding Anda berupa variable Array pada method seeder().
 
@@ -121,7 +121,7 @@ Contoh:
 $ php index.php Migration install seed attribute
 ```
 
-## Remove Migration
+## Menghapus Migration
 
 Untuk menghapus Migration beserta database local Anda dengan menggunakan perintah berikut.
 
