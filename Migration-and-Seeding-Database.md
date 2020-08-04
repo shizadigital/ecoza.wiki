@@ -1,4 +1,4 @@
-Untuk mengelola database dengan mudah, Anda dapat menggunakan metode Migration dan seeding pada proyek yang sedang Anda gunakan. Silahkan gunakan beberapa perintah di bawah ini untuk dapat mengelola database Anda dengan mudah. 
+Untuk mengelola database dengan mudah, Anda dapat menggunakan metode Migration dan seeding pada proyek yang sedang Anda kerjakan. Silahkan gunakan beberapa cara di bawah ini untuk dapat mengelola database Anda dengan mudah. 
 
 Silahkan gunakan command prompt/terminal pada komputer Anda.
 
