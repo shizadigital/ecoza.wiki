@@ -1,5 +1,3 @@
-## Installation and Configuration
-
 **1. Download atau Clone Ecommerce Shiza:**
 
 Clone:
