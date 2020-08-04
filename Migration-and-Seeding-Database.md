@@ -94,11 +94,11 @@ public function seeder(){
 }
 ```
 
-### 1. Impor semua Migration yang telah Anda buat serta data seeding yang terdapat didalamnya
+### 1. Install semua Migration yang telah Anda buat serta data seeding yang terdapat didalamnya
 ```sh
 $ php index.php Migration install seed
 ```
-### 2. Impor semua Migration yang telah Anda buat serta data yang terdapat didalamnya namun hanya untuk database tertentu
+### 2. Install semua Migration yang telah Anda buat serta data yang terdapat didalamnya namun hanya untuk database tertentu
 
 ```sh
 $ php index.php Migration install seed {table name}
