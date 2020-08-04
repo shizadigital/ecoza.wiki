@@ -1,5 +1,3 @@
-## Requirements
-
 - OS: Ubuntu 16.04 LTS or higher / Windows 7 or Higher (WampServer / XAMPP).
 - SERVER: Apache 2 or NGINX.
 - RAM: 2 GB or higher.
