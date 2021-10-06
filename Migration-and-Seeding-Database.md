@@ -1,6 +1,6 @@
 Untuk mengelola database dengan mudah, Anda dapat menggunakan metode Migration dan seeding pada proyek yang sedang Anda kerjakan. Silahkan gunakan beberapa cara di bawah ini untuk dapat mengelola database Anda dengan mudah. 
 
-Silahkan gunakan command prompt/terminal pada komputer Anda.
+Silahkan gunakan command prompt/terminal pada komputer Anda, lalu masuklah ke direktori proyek Anda yang terdapat pada localhost Anda.
 
 ## 1. Buat Migration Baru
 
@@ -79,7 +79,7 @@ $ php index.php Migration install attribute
 
 ## 3. Installasi Migration dengan Seeding
 
-Silahkan tambah perintah `seeder` setelah `install` untuk mengimpor database. Namun sebelum itu silahkan buat data seeding Anda berupa variable Array pada method seeder().
+Silahkan tambah perintah `seed` setelah `install` untuk mengimpor database. Namun sebelum itu silahkan buat data seeding Anda berupa variable Array pada method seeder().
 
 Contoh: 
 ```php
@@ -109,7 +109,7 @@ Contoh:
 $ php index.php Migration install seed attribute
 ```
 
-## Menghapus Migration
+## 4. Menghapus Migration
 
 Untuk menghapus Migration beserta database local Anda dengan menggunakan perintah berikut.
 
